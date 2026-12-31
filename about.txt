@@ -1,0 +1,5 @@
+Project Name: Dummy Repository
+
+Purpose: Learning Git and GitHub.
+
+This repository is created for practice.
