@@ -1,1 +1,4 @@
 Student Name: Ayush
+Age: 21
+College: ABC Engineering College
+Department: Computer Science
